@@ -23,6 +23,12 @@ claude mcp add --transport http dropslop https://dropslop.ai/mcp
 { "mcpServers": { "dropslop": { "type": "http", "url": "https://dropslop.ai/mcp" } } }
 ```
 
+**Clients that only start local (stdio) servers:** run the bridge in `stdio/`. It is Python with no dependencies and forwards each message to `https://dropslop.ai/mcp`.
+```json
+{ "mcpServers": { "dropslop": { "command": "python3", "args": ["/path/to/dropslop-mcp/stdio/dropslop_mcp.py"] } } }
+```
+Or with Docker: `docker build -t dropslop-mcp .` then `docker run -i --rm dropslop-mcp`. Set `DROPSLOP_API_KEY` to use a free account's key.
+
 Then ask: *"Check this paragraph: does it read as AI-written, and which phrases?"*
 
 ## Tools
