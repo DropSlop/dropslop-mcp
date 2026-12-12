@@ -42,7 +42,7 @@ Then ask: *"Check this paragraph: does it read as AI-written, and which phrases?
 | `dropslop_site_audit` | Crawl a domain, sitemap or URL list and score each page, so you can see which pages read most machine-made. |
 | `dropslop_critique_for_agent` | Fast draft critique for an editing agent: which paragraphs to edit, and which names and numbers must not change. |
 | `dropslop_diff_gate` | Pre-publish PASS/WARN/BLOCK check on a git diff's added prose. |
-| `dropslop_humanize`, `dropslop_surgical_humanize`, `dropslop_reroll_paragraph` | Rewrite a draft sentence by sentence to read more natural; a rewrite that invents a name, number or quote is refused and written again. |
+| `dropslop_humanize`, `dropslop_surgical_humanize`, `dropslop_reroll_paragraph` | Rewrite a draft sentence by sentence to read more natural. Review names, numbers and quotes before publishing. |
 | more | Voice profile and voice match, citation check, information-gain check, authorship and edit-history tools: see `tools/list`. |
 
 Over the free daily allowance, a call returns a plain message with a link to a free account.
