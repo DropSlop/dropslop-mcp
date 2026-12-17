@@ -2,6 +2,8 @@
 
 [![DropSlop MCP server](https://glama.ai/mcp/servers/DropSlop/dropslop-mcp/badge)](https://glama.ai/mcp/servers/DropSlop/dropslop-mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dropslop-dropslop-mcp-6ed8369c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dropslop-dropslop-mcp-6ed8369c)
+
 Check whether text reads as AI-written, see which phrases make it read that way, and audit a whole site, from Claude, ChatGPT, Cursor or any MCP client. **No account or API key is needed for a few calls a day.**
 
 - Remote MCP endpoint (streamable HTTP): `https://dropslop.ai/mcp`
